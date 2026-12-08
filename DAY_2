@@ -104,3 +104,54 @@ public class Main {
       }
     }
 }
+
+9.TO CHECK WHETHER THE NUMBER IS DIVISIBLE BY 3 OR NOT 
+// 3     DIVISIBLE BY 3
+//11     NOT DIVISIBLE BY 3 AND REMAINDER IS 2
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        int rem = a%3;
+        if (a%3==0)
+        {
+            System.out.println("DIVISIBLE BY 3");
+        }
+        else
+        {
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS " + rem);   
+        }
+    }
+}
+
+10.TO CHECK AND PRINT ACCORDING TO THE GIVEN CONDITION
+//DIVISIBLE BY 3   -- HI
+//DIVISIBLE BY 5   --HELLO
+//DIVISIBLE BY BOTH 3 AND 5  --HI HELLO
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        if (a%5==0 && a%3==0)
+        {
+            System.out.println("HI HELLO");
+        }
+        else if(a%5==0)
+        {
+            System.out.println("HELLO");
+        }
+        else if (a%3==0)
+        {
+            System.out.println("HI");
+        }
+        else{
+            System.out.println();
+        }
+    }
+}
