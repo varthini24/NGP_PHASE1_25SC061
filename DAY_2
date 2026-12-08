@@ -16,3 +16,25 @@ class Main{
         System.out.print(a%10);
     }
 }
+
+3.TO PRINT THE FLOAT VALUE GIVEN BY THE USER 
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float F = sc.nextFloat();
+        System.out.print(F);
+    }
+}
+
+4.TO PRINT ONLY THE SPECIFIC NUMBER OF DIGITS IN FLOAT
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float F = sc.nextFloat();
+        System.out.printf("%.2f",F);
+    }
+}
