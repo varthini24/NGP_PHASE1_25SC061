@@ -38,3 +38,16 @@ class Main
         System.out.printf("%.2f",F);
     }
 }
+
+5.TO PRINT THE FIRST CHARACTER IN THE STRING 
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char ch  = sc.next().charAt(0);
+        System.out.print(ch);
+    }
+}
+
+6.
