@@ -172,3 +172,43 @@ class Main
         }
     }
 }
+
+12.TO CHECK THE CONDITION AND PRINT THE OUTPUT AS PER THE GIVEN INPUT
+// 1 TO 100 UNITS -- RS.10/UNIT
+// 100 TO 200 UNITS -- RS.15/UNIT
+// 200 TO 300 UNITS -- RS.20/UNIT
+// ABOVE 300 -- RS.25/UNIT
+
+EXAMPLE: U=200 -> 100+100+50
+OUTPUT : 3500
+CHARGE FOR FIRST 100 UNITS - 10*100 = 1000
+CHARGE FOR 100 TO 200 UNITS - 15*100 = 1500
+CHARGE FOR 200 TO 250 UNITS - 20*50 = 1000
+TOTAL BILL = 1000+1500+1000 = 3500
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int units = sc.nextInt();
+        int bill;
+        if (units < 100)
+        {
+            bill = units * 10;
+        }
+        else if (units < 200)
+        {
+            bill = (100 * 10) + (units - 100) * 15;
+        }
+        else if (units < 300)
+        {
+            bill = (100 * 10) + (100 * 15) + (units - 200) * 20;
+        }
+        else
+        {
+            bill = (100 * 10) + (100 * 15) + (100 * 20) + (units - 300) *25;
+        }
+        System.out.println("Total Bill:" + bill);
+    }
+}
