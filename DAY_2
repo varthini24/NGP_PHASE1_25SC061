@@ -155,3 +155,20 @@ class Main
         }
     }
 }
+
+11.TO CHECK WHETHER THE GIVEN YEAR IS LEAP YEAR OR NOT
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int year = sc.nextInt();
+        if ((year%400==0) || (year%4==0 && year%100!=0))
+        {
+            System.out.print("Leap Year");
+        }
+        else{
+            System.out.println("Not a leap year");
+        }
+    }
+}
