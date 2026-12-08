@@ -50,4 +50,57 @@ class Main
     }
 }
 
-6.
+6.TO CHECK THE NUMBER IS EQUAL OR NOT
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if (a==0)
+      {
+        System.out.println("Equal");
+      }
+      else{
+        System.out.println("Not Equal");
+      }
+    }
+}
+
+7.GREATEST OF TWO NUMBERS
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = sc.nextInt();
+      if (a>b)
+      {
+        System.out.println( a + " is Greater.");
+      }
+      else{
+        System.out.println( b + " is Greater.");
+      }
+    }
+}
+}
+
+8.TO CHECK WHETHER THE NUMBER IS POSITIVE,NEGATIVE OR ZERO
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if (a>0)
+      {
+        System.out.println("Positive");
+      }
+      else if (a<0)
+      {
+        System.out.println("Negative");
+      }
+      else
+      {
+          System.out.println("Zero");
+      }
+    }
+}
