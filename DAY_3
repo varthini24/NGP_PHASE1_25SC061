@@ -1,0 +1,22 @@
+1.TO CHECK WHETHER THE GIVEN TIME IS VAILD OR NOT 
+// 0 0 0   - VALID
+//23 60 0  - INVALID
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int s = sc.nextInt();
+        if ((h>=0 && h<=23) & (m>=0 && m<=59) & (s>=0 && s<=59))
+        {
+            System.out.println("VALID");
+            
+        }
+        else{
+            System.out.println("INVALID");
+        }
+    }
+}
