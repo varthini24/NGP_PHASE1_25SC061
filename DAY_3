@@ -146,3 +146,19 @@ class Main
 }
 
 8.TO PRINT THE SUM OF THE GIVEN DIGITS
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        int count = 0;
+        while(d!=0)
+        {   
+            int rem = d % 10;
+            count = count + rem;
+            d = d/10;
+        }
+        System.out.println(count);
+    }
+}
