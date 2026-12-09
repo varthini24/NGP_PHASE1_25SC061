@@ -181,3 +181,27 @@ class Main
         System.out.println(ans);
     }
 }
+
+10.TO FIND THE OCCURRENCE OF THE SPECIFIC NUMEBER
+//OCCURRENCE OF THE SPECIFIC NUMEBER
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int num = sc.nextInt();
+        int s = sc.nextInt();
+        int count=0;
+        while(num!=0)
+        {
+            int sum = num %10;
+            if (sum == s)
+            {   
+                count++;
+            }
+            num = num/10;
+        }
+        System.out.println(count);
+    }
+}
