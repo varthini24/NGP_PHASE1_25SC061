@@ -112,4 +112,37 @@ class Main
     }
 }
 
-6.
+6.TO PRINT THE MULTIPLICATION TABLE 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int m = sc.nextInt();
+        int n = sc.nextInt();
+        for(int i=1;i<=n;i++)
+        {
+            System.out.println(m +"*"+ i + "=" + i*m);
+        }
+    }
+}
+
+7.TO PRINT THE COUNT OF THE GIVEN NUMBER
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        int count =0;
+        while(d!=0)
+        {
+            d=d/10;
+            count+=1;
+        }
+        System.out.println(count);
+    }
+}
+
+8.TO PRINT THE SUM OF THE GIVEN DIGITS
