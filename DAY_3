@@ -20,3 +20,96 @@ class Main
         }
     }
 }
+
+2.TO USE THE SWITCH CASE TO PRINT THE DEPARTMENT
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int choice = sc.nextInt();
+        switch(choice)
+        {
+            case 1:
+                System.out.println("CSE");
+                break;
+            case 2:
+                System.out.println("EEE");
+                break;
+            case 3:
+                System.out.println("CSBS");
+                break;
+            case 4:
+                System.out.println("CS");
+                break;
+            case 5:
+                System.out.println("AIML");
+                break;
+            default:
+            System.out.println("Invaild");
+        }
+    }
+}
+
+3.MINI CALCULATOR USING SWITCH STATEMENT
+import java.util.*;
+class Main 
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char c = sc.next().charAt(0);
+        switch (c)
+        {
+            case '+':
+                System.out.println(a+b);
+                break;
+            case '-':
+                System.out.println(a-b);
+                break;
+            case '*':
+                System.out.println(a*b);
+                break;
+            case '/':
+                System.out.println(a/b);
+                break;
+            default:
+            System.out.println("Invaild");
+        }
+    }
+}
+
+4.LOOPING STATEMENTS
+TO GET THE STARTING AND THE ENDING RANGE FROM THE USER AND PRINT THE VALUE 
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i = sc.nextInt();
+        int n = sc.nextInt();
+        for(;i<=n;i++){
+            System.out.println(i);
+        }
+    }
+}
+
+5.TO PRINT THE FACTORS OF THE GIVEN USER
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=1;i<=n;i++){
+            if (n%i == 0){
+                System.out.println(i);
+            }
+        }
+    }
+}
+
+6.
