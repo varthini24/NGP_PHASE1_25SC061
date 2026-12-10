@@ -284,6 +284,7 @@ class Main
   *****
    *****
     *****
+
 COMBINATION OF BASE 1 AND 2
 import java.util.*;
 class Main 
@@ -297,6 +298,61 @@ class Main
             for(col = 0;col<=row-1;col++)
             System.out.print(" ");
             for(col = 0;col<n;col++)
+            System.out.print("*");
+        }
+    }
+}
+
+10.
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+COMBINATION OF BASE 3 AND BASE 2 AND BASE 3
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col = 0;col<n-row;col++)
+            System.out.print("*");
+            for(col = 0;col<=row;col++)
+            System.out.print(" ");
+            for(col=0;col<n-row;col++)
+            System.out.print("*");
+        }
+    }
+}
+
+11.
+*     *
+**    **
+***   ***
+****  ****
+***** *****
+
+COMBINATION OF BASE 2 AND BASE 3 AND BASE 2
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col = 0;col<=row;col++)
+            System.out.print("*");
+            for(col = 0;col<=n-row-1;col++)
+            System.out.print(" ");
+            for(col=0;col<=row;col++)
             System.out.print("*");
         }
     }
