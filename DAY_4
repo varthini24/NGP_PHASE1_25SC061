@@ -46,6 +46,7 @@ class Main
 
 3.//TO PRINT THE PRIME NUMER WITHIN THE GIVEN RANGE
 
+
 import java.util.*;
 class Main 
 {
@@ -63,13 +64,9 @@ class Main
                     count++;
                 }
             }
-             if(count == 0)
+        if(count == 0)
         {
-            System.out.println("Prime");
-        }
-        else
-        {
-            System.out.println("Not a Prime");
+            System.out.println(j + " ");
         }
         }
        
