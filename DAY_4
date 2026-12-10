@@ -45,8 +45,6 @@ class Main
 }
 
 3.//TO PRINT THE PRIME NUMER WITHIN THE GIVEN RANGE
-
-
 import java.util.*;
 class Main 
 {
@@ -70,5 +68,37 @@ class Main
         }
         }
        
+    }
+}
+
+4.//TO CHECK WHETHER THE NUMBER IS STRONG NUMBER OR NOT
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+        int sum = 0;
+        int fact;
+        int x = num;
+        while(x!=0)
+        {
+          for(int i = 1;i<=x ;i++)
+        {
+            int d = x % 10;
+            fact = 1;
+            for(int j =1 ; j<=d;j++)
+            {
+                fact = fact*j;
+            }
+            sum+=fact;
+            x=x/10;
+        }  
+        }
+        if(sum == num)
+        System.out.println("Strong Number");
+        else
+        System.out.println("Not a strong Number");
     }
 }
