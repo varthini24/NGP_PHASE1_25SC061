@@ -192,3 +192,22 @@ class Main
         System.out.print("Odd count : " + odd);
     }
 }
+
+7.SWAPPING OF THE ELEMENTS WITHOUT TEMP VARIABLE AND WITHOUT ARITHMETIC OPERATIONS
+// A = 10    B = 20
+// A = 20    B = 10
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        n = n ^ m;
+        m = n ^ m;
+        n = n ^ m;
+        System.out.println("n = " + n);
+        System.out.println("m  " + m);
+    }
+}
