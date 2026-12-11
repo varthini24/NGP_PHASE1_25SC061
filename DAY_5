@@ -35,3 +35,49 @@ class Main
     *
   *   *
 *       *
+
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col = 0;col<n;col++)
+            {
+                if (col==row || row+col == n-1)
+                System.out.print("*");   
+                else
+                System.out.print(" ");
+            }
+        }
+	}
+}
+
+3.
+0101
+1010
+0101
+1010
+
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col = 0;col<n;col++)
+            {
+                if ((row+col) % 2 == 0)
+                System.out.print("0");   
+                else
+                System.out.print("1");
+            }
+        }
+	}
+}
