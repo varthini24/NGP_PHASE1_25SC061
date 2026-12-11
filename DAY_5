@@ -1,0 +1,37 @@
+SHAPE BASED PATETRNS
+
+1.
+* * * * *
+*       *
+*       *
+*       *
+*       *
+* * * * *
+
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col = 0;col<n;col++)
+            {
+                if (col==n-1 || col ==0 || row ==0 || row == n-1)
+                System.out.print("*");   
+                else
+                System.out.print(" ");
+            }
+        }
+	}
+}
+
+2.
+
+*       *
+  *   *
+    *
+  *   *
+*       *
