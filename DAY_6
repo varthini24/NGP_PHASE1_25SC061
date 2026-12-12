@@ -16,12 +16,12 @@ class Main
         {
             arr[i] = sc.nextInt();
         }
-        int sum = (n*(n+1)) /2;
+        int sum = (n*(n+1)) /2;    //(5*(5+1))/2 = 15;
         for(int i=0;i<n;i++)
         {
-            total +=arr[i];
+            total +=arr[i];       // 1+3+4+5 = 13 
         }
-        int finalans = sum - total;
+        int finalans = sum - total;  // 15 - 13 = 2
         System.out.print(finalans);
     }
 }
