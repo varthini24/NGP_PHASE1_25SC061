@@ -155,3 +155,74 @@ class Main
         }
     }
 }
+
+9.TO REVERSE THE STRING 
+// HELLO 
+
+//OLLEH
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev = " ";
+        for(char ch : s.toCharArray())
+        {
+            rev=ch+rev;
+            
+        }
+        System.out.print(rev);
+    }
+}
+
+FREQUENCY BASED PROBLEMS
+
+IT IS BASED ON THE ASCII VALUE OF THE STRING IT FIRST TAKES ONE ONE ELEMENT AND STORES IT IN THE TABLE AND PRINTS THE FINAL ANSWER ACCORIDING TO THE ASCII VALUES(IN ASCENDING ORDER)
+10.
+// BOTTLE 
+
+// BELO
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch : s.toCharArray())
+        arr[ch]++;
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i] == 1)      // TO PRINT ONLY THE DUPLICATE ELEMENTS (if (arr[i] > 1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+11.TO PRINT THE OCCURRENCE TIMES OF THE ELEMENT 
+// AAAPPPCCC
+// A 3 C 3 P 3
+
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch : s.toCharArray())
+        arr[ch]++;
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]>0)
+            System.out.println((char)(i) + " " + arr[i]);
+        }
+    }
+}
+
+
+
