@@ -269,3 +269,60 @@ class Main
     }
 }
 
+14.TO APPEND TWO STRINGS 
+// HII
+// HELLO
+
+// HIHELLO
+
+import java.util.*;               // WE CAN USE APPEND ONLY IN THE STRINGBUILDER OBJECT ALONE AS STRING IS IMMUTABLE 
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str1=sc.nextLine();
+        String str2=sc.nextLine();
+        StringBuilder obj1=new StringBuilder(str1);
+        obj1.append(str2);
+        System.out.print(obj1);
+    }
+}
+
+15.TO DELETE A RANGE OF CHARACTERS
+// HELLO
+// 1 3
+
+// HLO   // IT TAKES ONLY END-1
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str1=sc.nextLine();
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        StringBuilder obj1= new StringBuilder(str1);
+        obj1.delete(s,e);
+        System.out.print(obj1);
+    }
+}
+
+16.TO DELETE A SPECIFIC CHARACTER IN AN INDEX
+// hello
+// 2
+
+//helo
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str1=sc.nextLine();
+        int s = sc.nextInt();
+        StringBuilder obj1= new StringBuilder(str1);
+        obj1.deleteCharAt(s);
+        System.out.print(obj1);
+    }
+}
