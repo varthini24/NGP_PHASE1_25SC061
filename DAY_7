@@ -111,7 +111,7 @@ class Main
     }
 }
 
-TO CHANGE THE LOWERCASE TO UPPERCASE
+7.TO CHANGE THE LOWERCASE TO UPPERCASE
 // hello
 
 // HELLO
@@ -126,6 +126,32 @@ class Main
         {
             ch=(char)(ch-32);
             System.out.print(ch);
+        }
+    }
+}
+
+8.TO CHANGE THE UPPERCASE TO LOWERCASE AND VICEVERSA
+// Hi How are you ?
+
+// hI hOW ARE YOU ?
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String h;
+        for(char ch : s.toCharArray())
+        {
+            if(ch>=65 && ch<=90)     // if(ch>='A' && ch<='Z')
+            ch=(char)(ch+32);
+            else if(ch>=97 && ch<=122)
+            ch=(char)(ch-32);
+            else
+            ch=ch;
+            System.out.print(ch);
+            
         }
     }
 }
