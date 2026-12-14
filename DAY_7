@@ -46,3 +46,27 @@ class Main
         System.out.print(count);
     }
 }
+
+HERE WE ARE CALCULATING THE SPACES AND WITH THE NUMBER OF SPACES WE CALCULATE THE WORDS SO IF THERE ARE TRAILING SPACES IN THE FRONT AND BACK IT CALCULATES THAT TOO SO TO AVOID THE TRAILING SPACES WE USE trim() method
+
+//_hello_hi_
+// 2(does not takes the trailing spaces)
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String h = s.trim();
+        int count =0;
+        for(char ch : h.toCharArray())
+        {
+            if(ch ==' ')
+            count++;
+        }
+        System.out.println("Number of words:" + (count+1));
+    }
+}
+
+
