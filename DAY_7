@@ -225,4 +225,27 @@ class Main
 }
 
 
+12.TO CHECK THE STRING IS PALINDROME OR NOT
+// RACECAR -> TRUE
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev = "";
+        for(char ch : s.toCharArray())
+        {
+            rev = ch+rev;
+        }
+        if(s.equals(rev))
+        System.out.print("true");
+        else
+        System.out.print("false");
+    }
+}
+
+
+
 
