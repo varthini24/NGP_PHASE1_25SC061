@@ -14,6 +14,7 @@ class Main
     }
 }
 
+2.
 // HELLO HI 
 
 // HELLO ( ONLY ONE STRING IS EXECUTED )
@@ -48,7 +49,7 @@ class Main
 }
 
 HERE WE ARE CALCULATING THE SPACES AND WITH THE NUMBER OF SPACES WE CALCULATE THE WORDS SO IF THERE ARE TRAILING SPACES IN THE FRONT AND BACK IT CALCULATES THAT TOO SO TO AVOID THE TRAILING SPACES WE USE trim() method
-
+4.
 //_hello_hi_
 // 2(does not takes the trailing spaces)
 
@@ -69,4 +70,62 @@ class Main
     }
 }
 
+5.TO PRINT THE NUMBER OF VOWELS PRESENT IN  THE STRING
+// HELLO
 
+// 2
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().toUpperCase();
+        int count =0;
+        for(char ch : s.toCharArray())
+        {
+            if(ch == 'A' || ch == 'E' || ch == 'I' || ch =='O'||ch=='U')
+            count++;
+        }
+        System.out.println("Number of vowels:" + count);
+    }
+}
+
+
+6.TO CHANGE THE UPPERCASE LETTERS TO LOWERCASE WITHOUT USING IN-BUILD METHODS
+// HELLO
+
+// hello
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String h;
+        for(char ch : s.toCharArray())
+        {
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+    }
+}
+
+TO CHANGE THE LOWERCASE TO UPPERCASE
+// hello
+
+// HELLO
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String h;
+        for(char ch : s.toCharArray())
+        {
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+    }
+}
