@@ -1,7 +1,7 @@
 1.TO GET THE STRING FROM THE USER AND DISPLAY IT
-// HELLO
+// HELLO HI
 
-// HELLO
+// HELLO HI
 
 import java.util.*;
 class Main 
@@ -11,5 +11,38 @@ class Main
         String s = new String();
         s = sc.nextLine();
         System.out.print(s);
+    }
+}
+
+// HELLO HI 
+
+// HELLO ( ONLY ONE STRING IS EXECUTED )
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = new String();
+        s = sc.next();
+        System.out.print(s);
+    }
+}
+
+3.TO PRINT THE COUNT OF THE ELEMENTS IN THE STRING WITHOUT USING IN-BUILD METHODS 
+// HELLO
+
+// 5 
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = new String();
+        s = sc.next();
+        int count = 0;
+        for(char ch : s.toCharArray())
+        count++;
+        System.out.print(count);
     }
 }
