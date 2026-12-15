@@ -27,7 +27,7 @@ class Main
                 flag =1;
                 break;
             }
-            else if (arr[mid]>t)
+            else if (arr[mid]<t)
             low=mid+1;
             else
             high = mid-1;
