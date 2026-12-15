@@ -52,9 +52,9 @@ class Main
         int arr[] = new int[n];
         for(int i=0;i<n;i++)
         arr[i]=sc.nextInt();
-        for(int i=0;i<n;i++)
+        for(int i=0;i<n;i++)           // to reduce the no of iterations (for(int i=0;i<n-1;i++))
         {
-            for(int j=0;j<n-1;j++)
+            for(int j=0;j<n-1;j++)                                        for(int j=0;j<n-1-i;j++)
             {
                 if(arr[j]>arr[j+1])
                 {
@@ -63,6 +63,68 @@ class Main
                     arr[j+1]=temp;
                 }
             }
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i] + " ");
+    }
+}
+
+3.SELECTION SORT
+// 5
+// 7 4 9 2 5
+
+// 2 4 5 7 9 
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i =0;i<n-1;i++)
+        {
+            int mind  = i;
+            for(int j=i+1;j<n;j++)
+            {
+                if(arr[j]< arr[mind])
+                mind=j;
+            }
+            int temp = arr[i];
+            arr[i]=arr[mind];
+            arr[mind]=temp;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i] + " ");
+    }
+}
+
+4.INSERTION SORT 
+// 5
+// 7 4 9 2 5
+
+// 2 4 5 7 9 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i=1;i<n;i++)
+        {
+            int key = arr[i];
+            int j = i-1;
+            while(j>=0 && arr[j]>key)
+            {
+                arr[j+1]=arr[j];
+                j--;
+            }
+            arr[j+1]=key;
         }
         for(int i=0;i<n;i++)
         System.out.print(arr[i] + " ");
