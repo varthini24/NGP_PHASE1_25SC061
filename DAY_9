@@ -76,7 +76,7 @@ class Main
     }
 }
 
-3.TO FIND THE PERIMETER OF THE RECTANGLE
+4.TO FIND THE PERIMETER OF THE RECTANGLE
 // 5 5 
 // 25
 
@@ -101,5 +101,79 @@ class Main
         int b = obj.nextInt();
         Main obj1 = new Main(l,b);
         obj1.display();
+    }
+}
+
+5.5.Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
+import java.util.*;
+class Main{
+    int principalamt;
+    int time;
+    int rate;
+    Main(int p,int t,int r)
+    {
+        this.principalamt=p;
+        this.time=t;
+        this.rate=r;
+    }
+    void display()
+    {
+        int SI = (principalamt*time*rate)/100;
+        System.out.print("Simple Interest = "+SI);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        int t=sc.nextInt();
+        int r=sc.nextInt();
+        Main obj=new Main(p,r,t);
+        obj.display();
+    }
+}
+
+6.Find Square and Cube
+Question: Initialize a number using a constructor and find its square and cube.
+import java.util.*;
+class Main{
+    int number;
+    Main(int n)
+    {
+        this.number=n;
+    }
+    void display()
+    {
+        System.out.println("Power of 2 = "+(int)Math.pow(number,2));
+        System.out.println("Power of 3 = "+(int)Math.pow(number,3));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main(n);
+        obj.display();
+    }
+}
+
+7.TO CHECK THE NUMBER IS PERFECT SQUARE OR NOT USING METHOD NO ARGUMENT AND NO RETURN TYPE
+import java.util.*;
+class Main{
+    void ps()
+    {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        int count=0;
+        for(int i=1;i<=n;i++)
+        {
+            if(i*i==n)
+            {
+                count=1;
+                System.out.print("The number is perfect square");
+                break;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Main obj2=new Main();
+        obj2.ps();
     }
 }
