@@ -1,0 +1,41 @@
+1.DEFAULT CONSTRUCTOR
+TO PRINT THE DEFAULT VALUES OF THE DATATYPES 
+// OUTPUT - 0 NULL
+import java.util.*;
+class Main 
+{
+    int roll;
+    String name;
+    Main()
+    {
+     System.out.print(roll+" "+name);   
+    }
+    public static void main(String[] args)
+    {
+        Main obj = new Main();
+    }
+}
+
+2.PARAMETERIZED CONSTRUCTOR
+// 5 DEV
+
+// 5 DEV
+
+import java.util.*;
+class Main 
+{
+    int roll;
+    String name;
+    Main(int r,String n)
+    {
+       this.roll=r;
+       this.name=n;
+       System.out.print(roll+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r = sc.nextInt();
+        String n = sc.nextLine();
+        Main obj = new Main(r,n);
+    }
+}
