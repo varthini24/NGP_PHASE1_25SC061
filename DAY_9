@@ -75,3 +75,31 @@ class Main
         obj1.display();
     }
 }
+
+3.TO FIND THE PERIMETER OF THE RECTANGLE
+// 5 5 
+// 25
+
+import java.util.*;
+class Main 
+{
+    int length;
+    int breadth;
+    Main(int l,int b)
+    {
+       this.length=l;
+       this.breadth=b;
+    }
+    void display()
+    {
+        int total = length*breadth;
+        System.out.println(total);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int l = obj.nextInt();
+        int b = obj.nextInt();
+        Main obj1 = new Main(l,b);
+        obj1.display();
+    }
+}
