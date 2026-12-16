@@ -39,3 +39,39 @@ class Main
         Main obj = new Main(r,n);
     }
 }
+
+3.IMPORTANT TOPIC 
+
+COPY CONSTRUCTOR (THE CHANGE IN THE COPY CONSTRUCTOR WILL AFFECT THE ORIGINAL OBJECT ALSO )
+
+// 5 VASI
+
+// 24 VASI
+
+import java.util.*;
+class Main 
+{
+    int roll;
+    String name;
+    Main(int r,String n)
+    {
+       this.roll=r;
+       this.name=n;
+    }
+    Main(Main obj1)
+    {
+        obj1.roll=24;
+    }
+    void display()
+    {
+        System.out.println(roll+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
