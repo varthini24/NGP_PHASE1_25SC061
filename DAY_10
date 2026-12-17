@@ -1,0 +1,289 @@
+1.SINGLE INHERITANCE 
+class Grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj=new Father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        obj.gen2();
+        obj.gen1();
+    }
+}
+
+2.MULTILEVEL INHERITANCE 
+class grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class son extends father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        son s=new son();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        father f=new father();
+        f.gen2();
+        f.gen1();
+        grandfather g=new grandfather();
+        g.gen1();
+    }
+}
+
+3.HIERARCHICAL INHERITANCE
+class father{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class son extends father
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class daughter extends father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        daughter d=new daughter();
+        d.gen3();
+        d.gen1();
+        son s=new son();
+        s.gen2();
+        s.gen1();
+        father f=new father();
+        f.gen1();
+    }
+}
+
+4.HYBRID INHERITANCE 
+class grandfather{
+    void gen1()
+    {
+       System.out.println("Silver");
+    }
+}
+class father extends grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class mother extends father{
+    void gen21()
+    {
+        System.out.println("Diamond");
+    }
+}
+class son extends father{
+    void gen3()
+    {
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("HYBRID INHERITANCE");
+        son s=new son();
+        System.out.println("Son Properties");
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        mother m=new mother();
+        System.out.println("Mother properties");
+        m.gen21();
+        m.gen2();
+        m.gen1();
+        father f=new father();
+        System.out.println("Father properties");
+        f.gen2();
+        f.gen1();
+        grandfather g=new grandfather();
+        g.gen1();
+    }
+}
+
+5.FINAL CLASS
+class A{
+    final void display()
+    {
+        System.out.println("this is class A");
+    }
+}
+class B extends A{
+    void display()
+    {
+        System.out.println("this is class B");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+} //SHOWS ERROR 
+
+6.FINAL VARIABLE 
+class Main{
+    public static void main (String[] args) {
+        final int a=10;
+        a=20;
+        System.out.print(a);
+    }
+} //SHOWS ERROR 
+
+7.FINAL METHOD 
+class Grandfather{
+    final void display()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void display()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj=new Father();
+        obj.display();
+    }
+} //SHOWS ERROR 
+
+8.Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
+
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+
+9.SUPER KEYWORD
+class A{
+    int a=10;
+    A()
+    {
+        System.out.println("SUPER CLASS COMSTRUCTOR");
+    }
+    void display()
+    {
+        System.out.println("super class");
+    }
+}
+class B extends A{
+    int a=15;
+    B()
+    {
+        super();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display()
+    {
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("superclass variable:"+super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+}
