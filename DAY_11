@@ -122,10 +122,10 @@ class Main
     int calculateTotal(int a,int b,int c,int d){
         return a + b + c + d;
     }
-    void dispaly(String name,int roll_no,int total){
+    void display(int total){
         System.out.println("--------- Student Details --------");
         System.out.println("Student Name: " + name);
-        System.out.println("Roll Number: "+roll_no);
+        System.out.println("Roll Number: "+regno);
         System.out.println("Total Marks: "+total);
     }
     public static void main (String[] args) {
@@ -172,6 +172,109 @@ class Main
         System.out.print("Invalid input given!");
         return;
         }
-        obj.dispaly(name,roll_no,total);
+        obj.display(total);
     }
 }
+
+
+5.METHOD OVERRIDING
+
+
+OP-To process pin is required
+Process through bank
+import java.util.*;
+class Payment{
+    void pay()
+    {
+        System.out.println("Payement should be processed through bank");
+    }
+}
+class gpay extends Payment{
+    void pay()
+    {
+        System.out.println("To process pin is required");
+    }
+}
+class CreditCard extends Payment{
+    void pay(){
+        System.out.println("Process through bank");
+    }
+}
+class Main{
+public static void main (String[] args) {
+    Payment g = new gpay();
+    g.pay();
+    Payment C = new CreditCard();
+    C.pay();
+}
+}
+
+6.
+A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+import java.util.*;
+class Shape{
+    void calculateArea()
+    {
+        System.out.println("Area of the sahpes are calculated.");
+    }
+}
+class Circle extends Shape{
+    void calculateArea()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the value of pi: ");
+        float p = sc.nextFloat();
+        System.out.println("Enter the radius:");
+        int r=sc.nextInt();
+        System.out.println("Area of the circle: "+(p*r*r));
+    }
+}
+class Rectangle extends Shape{
+    void calculateArea(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the length:");
+        int len = sc.nextInt();
+        System.out.println("Enter the breadth:");
+        int bre = sc.nextInt();
+        System.out.println("Area of the rectangle: "+(2*len*bre));
+    }
+}
+class Triangle extends Shape{
+    void calculateArea()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the base:");
+        int base = sc.nextInt();
+        System.out.println("Enter the height:");
+        int hei = sc.nextInt();
+        System.out.println("Area of the Triangle: "+((base*hei)/2));
+    }
+}
+class Main{
+public static void main (String[] args) {
+   Shape r = new Rectangle();
+   r.calculateArea();
+   Shape t = new Triangle();
+   t.calculateArea();
+}
+}
+
