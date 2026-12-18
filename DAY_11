@@ -278,3 +278,95 @@ public static void main (String[] args) {
 }
 }
 
+(OR)
+
+WITH THE USE OF CONSTRUCTORS
+
+import java.util.*;
+class Shape {
+	Shape()
+	{
+		System.out.println("A class shape has been initialized");
+	}
+	void calculateArea()
+	{
+		System.out.println("The Area is calculated");
+	}
+}
+class Circle extends Shape {
+	double radius;
+	Circle(double r)
+	{
+		this.radius=r;
+	}
+	void calculateArea()
+	{
+		double area=3.14*radius*radius;
+		System.out.println("The area of Circle: "+area);
+	}
+}
+class rectangle extends Shape {
+	double length;
+	double breadth;
+	rectangle(double l,double b)
+	{
+		this.length=l;
+		this.breadth=b;
+	}
+	void calculateArea()
+	{
+		double area=length*breadth;
+		System.out.println("Area of rectangle: "+area);
+	}
+}
+class triangle extends Shape {
+	double base;
+	double height;
+	triangle(double be,double h)
+	{
+		this.base=be;
+		this.height=h;
+	}
+	void calculateArea()
+	{
+		double area=0.5*base*height;
+		System.out.println("Area of triangle: "+area);
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the shape: ");
+		String shape=sc.next();
+		switch(shape)
+		{
+		    case "Circle":
+		        System.out.println("Enter the radius: ");
+		        double radius=sc.nextDouble(); 
+		        Shape c=new Circle(radius);
+		        c.calculateArea();
+		        break;
+		    case "rectangle":
+		        System.out.println("Enter the length: ");
+		        double length=sc.nextInt();
+		        System.out.println("Enter the breadth: ");
+		        double breadth=sc.nextInt();
+		        Shape r=new rectangle(length,breadth);
+		        r.calculateArea();
+		        break;
+		     case "triangle":
+		        System.out.println("Enter the base: ");
+		        double base = sc.nextDouble();
+		        System.out.println("Enter the height: ");
+		        double height= sc.nextDouble();
+		        Shape t=new triangle(base,height);
+		        t.calculateArea();
+		        break;
+		      default:
+		         System.out.println("invalid shape");
+		         break;
+		}
+		
+		
+	}
+}
