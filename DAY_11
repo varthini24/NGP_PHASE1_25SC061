@@ -53,3 +53,125 @@ class Main{
         obj.display(c,d);
     }
 }
+
+3.DIFFERENT ORDER OF PARAMETERS
+
+// 10 s
+
+// 10 s
+// s 10
+
+import java.util.*;
+class Main{
+    void display(int a , char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char a,int b){
+        System.out.println(a+" "+b);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        char b = sc.next().charAt(0);
+        Main obj = new Main();
+        obj.display(a,b);
+        obj.display(b,a);
+    }
+}
+
+4.
+You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+import java.util.*;
+class Main 
+{
+    String name;
+    int regno;
+    
+    Main(String n,int r){
+        this.name=n;
+        this.regno=r;
+    }
+     int calculateTotal(int a,int b){
+        return a + b;
+    }
+    int calculateTotal(int a,int b,int c){
+        return a + b + c;
+    }
+    int calculateTotal(int a,int b,int c,int d){
+        return a + b + c + d;
+    }
+    void dispaly(String name,int roll_no,int total){
+        System.out.println("--------- Student Details --------");
+        System.out.println("Student Name: " + name);
+        System.out.println("Roll Number: "+roll_no);
+        System.out.println("Total Marks: "+total);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int total=0;
+        System.out.println("Enter the name:");
+        String name = sc.nextLine();
+        System.out.println("Enter the roll number:");
+        int roll_no = sc.nextInt();
+        System.out.println("Enter the number of subjects:");
+        int n = sc.nextInt();
+        Main obj = new Main(name,roll_no);
+        if(n==2){
+            System.out.println("Enter the mark1:");
+            int a = sc.nextInt();
+            System.out.println("Enter the mark2:");
+            int b = sc.nextInt();
+            total = obj.calculateTotal(a,b);
+            
+        }
+        else if (n==3){
+            System.out.println("Enter the mark1:");
+            int a = sc.nextInt();
+            System.out.println("Enter the mark2:");
+            int b = sc.nextInt();
+            System.out.println("Enter the mark3:");
+            int c = sc.nextInt();
+            total = obj.calculateTotal(a,b,c);
+            
+        }
+        else if(n==4)
+        {
+            System.out.println("Enter the mark1:");
+            int a = sc.nextInt();
+            System.out.println("Enter the mark2:");
+            int b = sc.nextInt();
+            System.out.println("Enter the mark3:");
+            int c = sc.nextInt();
+            System.out.println("Enter the mark4:");
+            int d = sc.nextInt();
+            total = obj.calculateTotal(a,b,c,d);
+        }
+        else{
+        System.out.print("Invalid input given!");
+        return;
+        }
+        obj.dispaly(name,roll_no,total);
+    }
+}
