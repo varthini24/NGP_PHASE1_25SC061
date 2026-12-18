@@ -400,3 +400,72 @@ class Main
         obj2.start();
     }
 }
+
+
+8.INTERFACES 
+
+interface Camera
+{
+    void photo();
+}
+interface Music
+{
+    void playsongs();
+}
+class Vivo implements Camera,Music
+{
+    public void photo(){
+        System.out.println("Clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("Quality of the speakers are good!");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        Vivo v = new Vivo();
+        v.photo();
+        v.playsongs();
+    }
+}
+
+9.
+
+
+import java.util.*;
+interface Payment{
+    void pay(double amount);
+}
+class GooglePay implements Payment{
+    public void pay(double amount){
+        System.out.println("Paid using google pay");
+        System.out.println("The amount you have paid "+ amount);
+    }
+}
+class CreditCard implements Payment{
+    public void pay(double amount){
+        System.out.println("Paid using CreditCard");
+        System.out.println("The amount you have paid "+ amount);
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double amount = sc.nextDouble();
+        int choice = sc.nextInt();
+        switch(choice){
+            case 1:
+                GooglePay g = new GooglePay();
+                g.pay(amount);
+                break;
+            case 2:
+                CreditCard c = new CreditCard();
+                c.pay(amount);
+                break;
+            case 3:
+                System.out.println("Invalid input!!");
+        }
+    }
+}
