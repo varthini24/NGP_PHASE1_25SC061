@@ -578,3 +578,50 @@ true
 
 15. firstElement() 
 Returns the bottom (first) element
+
+
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Stack<Integer> s = new Stack<Integer> ();
+        System.out.println("TO PUSH THE ELEMENTS INTO THE STACK");
+        s.push(10);
+        s.push(20);
+        s.push(30);
+        System.out.println(s);
+        System.out.println("TO POP THE ELEMENET FROM THE STACK");
+        s.pop(30);
+        System.out.println(s);
+        System.out.println("TO PRINT THE TOP ELEMENT FROM THE STACK");
+        System.out.println(s.peek());
+        System.out.println("TO CHECK THE STACH IS EMPTY OR NOT");
+        System.out.println(s.empty());
+        System.out.println("TO SEARCH THE ELEMENT FROM THE STACK");
+        System.out.println(s.search(10));
+        System.out.println("TO ADD AN ELEMENT INTO THE STACK");
+        s.add(40);
+        s.add(50);
+        System.out.println(s);
+        System.out.println("TO GET THE ELEMENT FROM ITS INDEX");
+        System.out.println(s.get(1));
+        System.out.println("TO UPDATE AN ELEMENT");
+        System.out.println(s.set(1,100));
+        System.out.println("TO CHECK WHETHER AN ELEMENT EXIST OR NOT");
+        System.out.println(s.contains(100));
+        System.out.println("TO REMOVE THE ELEMENT FROM THE STACK USING ITS INDEX");
+        s.remove(100);
+        System.out.println(s);
+        System.out.println("TO REMOVE THE SPECIFIC ELEMENT ");
+        s.remove(Integer.valueOf(10));
+        System.out.println(s);
+        System.out.println("TO CLEAN THE ELEMENT");
+        System.out.println(s);
+        System.out.println("TO CHECK THE STACK IS EMPTY OR NOT");
+        System.out.println(s.isEmpty());
+        System.out.println("TO RETURN THE BOTTOM FIRST ELEMENT");
+        System.out.println(s.firstElement());
+        
+    }
+}
