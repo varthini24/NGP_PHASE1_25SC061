@@ -260,8 +260,10 @@ class Main
 SUPER CLASS COMSTRUCTOR
 super class
 SUB CLASS CONSTRUCTOR
-superclass variable:10
 sub class display method
+superclass variable:10
+
+
 class A{
     int a=10;
     A()
