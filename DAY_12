@@ -14,6 +14,7 @@ class Main
     }
 }
 
+2.
 // TO ACCEPT THE INPUT FROM THE USER
 
 import java.util.*;
@@ -29,6 +30,7 @@ class Main
     }
 }
 
+3.
 // USING GENERICS (IT ACCEPTS ONLY THE VALUES THAT ARE SPECIFIED IN THE GENERICS OTHER VALUES ARE NOT ADDED)
 
 import java.util.*;
@@ -40,5 +42,81 @@ class Main
         obj.add(15);
         obj.add(2.5);      // IT THROWS ERROR 
         System.out.println(obj);
+    }
+}
+
+4.
+// TO ADD A DATA INTO THE INDEX AND PRINT THEM (IN ARRAY LIST THE DATA IS NOT MODIFIED INSTEAD A DATA IS ADDED INTO THE INDEX)
+
+// 5 
+// 10 20 30 40 50 
+
+// [10, 78, 20, 30, 60, 40, 50]
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        ArrayList <Integer> obj = new ArrayList <Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,78);
+        obj.add(4,60);
+        System.out.println(obj);
+        System.out.println(obj.get(4));
+    }
+}
+
+5.
+// TO USE THE SET , GET AND REMOVE TO MODIFY THE ARRAY 
+
+// 5 ( 10 20 30 40 50)
+
+// [10,20,30,40,50]
+// [10,100,30,40,50]
+// 50
+// [10,100,40,50]
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        ArrayList <Integer> obj = new ArrayList <Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.set(1,100);
+        System.out.println(obj);
+        System.out.println(obj.get(4));
+        obj.remove(2);
+        System.out.println(obj);
+    }
+}
+
+6. 
+// TO REMOVE THE PARTICULAT VALUE AND TO PRINT THE SIZE OF THE ARRAY 
+
+// 5 ( 10 20 30 40 50 )
+// [10,20,30,40,50]
+// [10,20,30,40]
+// 4
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        ArrayList <Integer> obj = new ArrayList <Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(50));
+        System.out.println(obj);
+        System.out.println(obj.size());
     }
 }
