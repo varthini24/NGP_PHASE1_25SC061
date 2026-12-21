@@ -256,6 +256,12 @@ class Main
 }
 
 9.SUPER KEYWORD
+//
+SUPER CLASS COMSTRUCTOR
+super class
+SUB CLASS CONSTRUCTOR
+superclass variable:10
+sub class display method
 class A{
     int a=10;
     A()
