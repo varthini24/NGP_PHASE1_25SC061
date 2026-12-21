@@ -270,6 +270,8 @@ obj.clear();
 14. isEmpty()
 Checks whether list is empty.
 obj.isEmpty();  
+
+
 // TO ADD THE ELEMENTS INTO THE LINKED LIST
 [10, 20]
 TO ADD ELEMENT AT THE FRONT
@@ -391,7 +393,7 @@ class Student
     }
 }
 
-
+11.
 Scenario: Supermarket Billing System
 A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
 Problem Statement
@@ -470,3 +472,4 @@ class Shopping
         System.out.println("Final Amount : "+discount);
     }
 }
+
