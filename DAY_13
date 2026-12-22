@@ -1,0 +1,371 @@
+1.HASHSET
+IT DOES NOT MAINTAIN THE ORDER 
+
+1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+
+4. size()
+Returns the total number of elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.size();
+
+5. isEmpty()
+Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.isEmpty();
+
+6. clear()
+Removes all elements from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.clear();
+
+7. addAll()
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.addAll(hs2);
+
+8. removeAll()
+Removes all elements that are common between two collections from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.removeAll(hs2);
+
+9. retainAll()
+Keeps only the common elements between two collections and removes the remaining elements.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.retainAll(hs2);
+
+10. iterator()
+Returns an iterator to traverse the elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+Iterator<Integer> it = hs.iterator();
+
+
+//
+3
+TO ADD AN ELEMENT
+10
+20
+30
+[20, 10, 30]
+TO REMOVE AN ELEMENT
+10
+[20, 30]
+TO CHECK THE ELEMENT IS THERE IN THE SET OR NOT
+true
+TO CHECK THE SIZE OF THE SET
+2
+TO CHECK THE SET IS EMPTY OR NOT
+false
+TO CLEAR THE ELEMENTS IN THE SET
+[]
+NEXT SET 
+3
+TO ADD ELEMENTS INTO THE SET 2
+30
+40
+50
+[50, 40, 30]
+TO ADD ALL THE ELEMENTS IN THE SET 1 AND IN SET 2
+[50, 20, 40, 10, 30]
+TO KEEP ONLY THE COMMON ELEMENTS IN SET 1
+[50, 40, 30]
+TO REMOVE ALL THE ELEMENTS FROM THE SET 2
+[50, 40, 30]
+50
+40
+30
+
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        HashSet<Integer> hs = new HashSet<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("TO ADD AN ELEMENT");
+        for(int i=0;i<n;i++)
+        {
+            hs.add(sc.nextInt());
+        }
+        System.out.println(hs);
+        System.out.println("TO REMOVE AN ELEMENT");
+        hs.remove(sc.nextInt());
+        System.out.println(hs);
+        System.out.println("TO CHECK THE ELEMENT IS THERE IN THE SET OR NOT");
+        System.out.println(hs.contains(20));
+        System.out.println("TO CHECK THE SIZE OF THE SET");
+        System.out.println(hs.size());
+        System.out.println("TO CHECK THE SET IS EMPTY OR NOT");
+        System.out.println(hs.isEmpty());
+        System.out.println("TO CLEAR THE ELEMENTS IN THE SET");
+        hs.clear();
+        System.out.println(hs);
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet <Integer> hs2 = new HashSet<Integer>();
+        System.out.println("NEXT SET ");
+        int n1=sc.nextInt();
+        System.out.println("TO ADD ELEMENTS INTO THE SET 2");
+        for(int i=0;i<n1;i++){
+            hs2.add(sc.nextInt());
+        }
+        System.out.println(hs2);
+        System.out.println("TO ADD ALL THE ELEMENTS IN THE SET 1 AND IN SET 2");
+        hs.addAll(hs2);
+        System.out.println(hs);
+        System.out.println("TO KEEP ONLY THE COMMON ELEMENTS IN SET 1");
+        hs.retainAll(hs2);
+        System.out.println(hs);
+        System.out.println("TO REMOVE ALL THE ELEMENTS FROM THE SET 2");
+        hs.removeAll(hs2);
+        System.out.println(hs2);
+        Iterator <Integer> it = hs2.iterator();
+        while(it.hasNext())
+        {
+            System.out.println(it.next());
+        }
+    }
+}
+
+
+2.LINKED HASHSET
+
+Common Inbuilt Methods in LinkedHashSet
+1. add()
+Adds an element to the LinkedHashSet. Duplicate elements are not allowed.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+2. remove()
+Removes the specified element from the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the LinkedHashSet. Returns true or false.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.contains(20);
+
+4. size()
+Returns the total number of elements present in the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.size();
+
+5. isEmpty()
+Checks whether the LinkedHashSet is empty. Returns true if empty; otherwise, false.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.isEmpty();
+
+6. clear()
+Removes all elements from the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.clear();
+
+7. addAll()
+Adds all elements from another collection into the LinkedHashSet. Duplicate elements are ignored.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.addAll(lhs2);
+
+8. removeAll()
+Removes all elements from the first LinkedHashSet that are present in the second LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.removeAll(lhs2);
+
+9. retainAll()
+Keeps only the common elements between two LinkedHashSets and removes the remaining elements.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.retainAll(lhs2);
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the LinkedHashSet one by one.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+Iterator<Integer> it = lhs.iterator();
+
+
+//
+3
+TO ADD ELEMENTS INTO THE LINKED HASH SET
+10. 
+20
+30
+[10, 20, 30]
+TO REMOVE AN ELEMENT
+10
+[20, 30]
+TO CHECK THE ELEMENT IS THERE IN THE SET OR NOT
+true
+TO CHECK THE SIZE OF THE SET
+2
+TO CHECK THE SET IS EMPTY OR NOT
+false
+TO CLEAR THE ELEMENTS IN THE SET
+[]
+INPUTS FOR LINKED HASH SET 2 
+3
+TO ADD ELEMENTS INTO THE SET 2
+30
+40
+50
+[30, 40, 50]
+TO ADD ALL THE ELEMENTS IN THE SET 1 AND IN SET 2
+[10, 20, 30, 40, 50]
+TO KEEP ONLY THE COMMON ELEMENTS IN SET 1
+[30, 40, 50]
+TO REMOVE ALL THE ELEMENTS FROM THE SET 2
+[30, 40, 50]
+TO PRINT THE ELEMENTS USING ITEARTOR
+30
+40
+50
+
+
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("TO ADD ELEMENTS INTO THE LINKED HASH SET");
+        for(int i=0;i<n;i++)
+        {
+            lhs.add(sc.nextInt());
+        }
+        System.out.println(lhs);
+        System.out.println("TO REMOVE AN ELEMENT");
+        lhs.remove(sc.nextInt());
+        System.out.println(lhs);
+        System.out.println("TO CHECK THE ELEMENT IS THERE IN THE SET OR NOT");
+        System.out.println(lhs.contains(20));
+        System.out.println("TO CHECK THE SIZE OF THE SET");
+        System.out.println(lhs.size());
+        System.out.println("TO CHECK THE SET IS EMPTY OR NOT");
+        System.out.println(lhs.isEmpty());
+        System.out.println("TO CLEAR THE ELEMENTS IN THE SET");
+        lhs.clear();
+        System.out.println(lhs);
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        LinkedHashSet <Integer> lhs2 = new LinkedHashSet<Integer>();
+        System.out.println("INPUTS FOR LINKED HASH SET 2 ");
+        int n1=sc.nextInt();
+        System.out.println("TO ADD ELEMENTS INTO THE SET 2");
+        for(int i=0;i<n1;i++){
+            lhs2.add(sc.nextInt());
+        }
+        System.out.println(lhs2);
+        System.out.println("TO ADD ALL THE ELEMENTS IN THE SET 1 AND IN SET 2");
+        lhs.addAll(lhs2);
+        System.out.println(lhs);
+        System.out.println("TO KEEP ONLY THE COMMON ELEMENTS IN SET 1");
+        lhs.retainAll(lhs2);
+        System.out.println(lhs);
+        System.out.println("TO REMOVE ALL THE ELEMENTS FROM THE SET 2");
+        lhs.removeAll(lhs2);
+        System.out.println(lhs2);
+        Iterator <Integer> it = lhs2.iterator();
+        System.out.println("TO PRINT THE ELEMENTS USING ITEARTOR");
+        while(it.hasNext())
+        {
+            System.out.println(it.next());
+        }
+    }
+}
+
+2.
