@@ -368,4 +368,472 @@ class Main
     }
 }
 
-2.
+3.TREE SET
+GIVES THE SORTED ARRAY
+
+1. add()
+Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+2. remove()
+Removes the specified element from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the TreeSet. Returns true or false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.contains(20);
+
+4. size()
+Returns the total number of elements present in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.size();
+
+5. isEmpty()
+Checks whether the TreeSet is empty. Returns true if empty; otherwise, false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.isEmpty();
+
+6. clear()
+Removes all elements from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.clear();
+
+7. addAll()
+Adds all elements from another collection into the TreeSet. Duplicate elements are ignored.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.addAll(ts2);
+
+8. removeAll()
+Removes all elements from the first TreeSet that are present in the second TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.removeAll(ts2);
+
+9. retainAll()
+Keeps only the common elements between two TreeSets and removes the remaining elements.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.retainAll(ts2);
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the TreeSet one by one in ascending order.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+Iterator<Integer> it = ts.iterator();
+
+11. first()
+Returns the first (smallest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.first();
+
+12. last()
+Returns the last (largest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.last();
+
+13. higher()
+Returns the smallest element strictly greater than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.higher(20);
+
+14. lower()
+Returns the largest element strictly smaller than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.lower(20);
+
+15. ceiling()
+Returns the smallest element greater than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.ceiling(15);
+
+16. floor()
+Returns the largest element smaller than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.floor(25);
+
+17. pollFirst()
+Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollFirst();
+
+18. pollLast()
+Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollLast();
+
+19. descendingSet()
+Returns a reverse-order view of the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.descendingSet();
+
+20. subSet()
+Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.add(40);
+ts.subSet(10, 30);
+
+
+//   USED TO PRINT THE SET IN THE SORTED MANNER
+5
+7
+5
+2
+9
+1
+[1, 2, 5, 7, 9]
+
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        ArrayList<Integer> a = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        a.add(sc.nextInt());
+        
+        TreeSet<Integer> tr = new TreeSet<Integer>(a);
+        System.out.println(tr);
+    }
+}
+
+
+
+
+//
+3
+TO ADD THE ELEMENTS INTO THE SET
+10
+20
+30
+[10, 20, 30]
+TO REMOVE THE ELEMENT FROM THE SET
+10
+[20, 30]
+TO CHECK WHETHER THE ELEMENT IS THERE IN THE SET OR NOT
+true
+TO PRINT THE SIZE OF THE SET
+2
+TO CHECK WHETHER THE SET IS EMPTY OR NOT
+false
+ELEMENTS OD SET 2
+3
+TO ADD ELEMENTS INTO THE SET 2
+30
+40
+50
+TO ADD ALL THE ELEMENTS INTO THE TREESET
+[20, 30, 40, 50]
+REMOVE ALL THE ELEMENTS FROM THE FIRST TREESET THAT ARE IN THE SET2
+[20]
+TO KEEP ONLY THE COMMON ELEMENTS BETWEEN TWO SETS AND REMOVE ALL OTHER
+[]
+TO PRINT THE ELEMNTS USING ITERATOR
+30
+40
+50
+TO RETURN THE FIRST SMALLEST ELEMENT IN THE SET
+30
+TO RETURN THE LAST GREATEST ELEMENT IN THE SET
+50
+TO RETURN THE SMALLEST ELEMENT GREATER THAN THE SPECIFIED ONE
+30
+TO RETURN THE LARGEST ELEMENT SMALLER THAN THE SPECIFIED ONE
+null
+TO RETURN THE SAMLLEST ELEMENT GREATER THAN OR EQUAL TO THE SPECIFIED ONE
+30
+TO RETURN THE LARGEST ELEMENT SMALLER ELEMENT OR EQUAL TO THE SPECIFIED ONE
+null
+REMOVES AND RETURN THE FIRST SMALL ELEMENT
+30
+REMOVES AND RETURNS THE LARGEST ELEMNET
+50
+TO PRINT THE REVERSE ORDER OF THE SET
+[50, 40, 30]
+TO RETURN A VIEW OF ELEMENT WITHIN THE SPECIFIED RANGE
+[30, 40]
+
+
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        TreeSet<Integer> ts = new TreeSet<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("TO ADD THE ELEMENTS INTO THE SET");
+        for(int i=0;i<n;i++)
+        ts.add(sc.nextInt());
+        System.out.println(ts);
+        System.out.println("TO REMOVE THE ELEMENT FROM THE SET");
+        ts.remove(sc.nextInt());
+        System.out.println(ts);
+        System.out.println("TO CHECK WHETHER THE ELEMENT IS THERE IN THE SET OR NOT");
+        System.out.println(ts.contains(20));
+        System.out.println("TO PRINT THE SIZE OF THE SET");
+        System.out.println(ts.size());
+        System.out.println("TO CHECK WHETHER THE SET IS EMPTY OR NOT");
+        System.out.println(ts.isEmpty());
+        System.out.println("ELEMENTS OD SET 2");
+        int n2 = sc.nextInt();
+        TreeSet<Integer> ts2=new TreeSet<Integer>();
+        System.out.println("TO ADD ELEMENTS INTO THE SET 2");
+        for(int i=0;i<n2;i++)
+        ts2.add(sc.nextInt());
+        System.out.println("TO ADD ALL THE ELEMENTS INTO THE TREESET");
+        ts.addAll(ts2);
+        System.out.println(ts);
+        System.out.println("REMOVE ALL THE ELEMENTS FROM THE FIRST TREESET THAT ARE IN THE SET2");
+        ts.removeAll(ts2);
+        System.out.println(ts);
+        System.out.println("TO KEEP ONLY THE COMMON ELEMENTS BETWEEN TWO SETS AND REMOVE ALL OTHER");
+        ts.retainAll(ts2);
+        System.out.println(ts);
+        System.out.println("TO PRINT THE ELEMNTS USING ITERATOR");
+        Iterator<Integer> it = ts2.iterator();
+        while(it.hasNext()){
+        System.out.println(it.next());
+        }
+        System.out.println("TO RETURN THE FIRST SMALLEST ELEMENT IN THE SET");
+        System.out.println(ts2.first());
+        System.out.println("TO RETURN THE LAST GREATEST ELEMENT IN THE SET");
+        System.out.println(ts2.last());
+        System.out.println("TO RETURN THE SMALLEST ELEMENT GREATER THAN THE SPECIFIED ONE");
+        System.out.println(ts2.higher(20));
+        System.out.println("TO RETURN THE LARGEST ELEMENT SMALLER THAN THE SPECIFIED ONE");
+        System.out.println(ts2.lower(10));
+        System.out.println("TO RETURN THE SAMLLEST ELEMENT GREATER THAN OR EQUAL TO THE SPECIFIED ONE");
+        System.out.println(ts2.ceiling(15));
+        System.out.println("TO RETURN THE LARGEST ELEMENT SMALLER ELEMENT OR EQUAL TO THE SPECIFIED ONE");
+        System.out.println(ts2.floor(25));
+        System.out.println("REMOVES AND RETURN THE FIRST SMALL ELEMENT");
+        System.out.println(ts2.pollFirst());
+        System.out.println("REMOVES AND RETURNS THE LARGEST ELEMENT");
+        System.out.println(ts2.pollLast());
+        ts2.add(30);
+        ts2.add(50);
+        System.out.println("TO PRINT THE REVERSE ORDER OF THE SET");
+        System.out.println(ts2.descendingSet());
+        System.out.println("TO RETURN A VIEW OF ELEMENT WITHIN THE SPECIFIED RANGE");
+        System.out.println(ts2.subSet(30,50));
+    }
+}
+
+
+4.QUEUE SET USING LINKED LIST 
+
+QUEUE IS AN INTERFACE SO IT CANNOT BE IMPLEMENTED DIRECTLY SO WE NEED CLASS 
+
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+// 5
+Elements in the array
+1
+2
+3
+4
+6
+[1, 2, 3, 4, 6]
+To insert the element into the queue and returns true if it is successful
+8
+true
+[1, 2, 3, 4, 6, 8]
+To remove and return the first element from the queue
+1
+[2, 3, 4, 6, 8]
+To remove and return the first element
+2
+To return the first element without removing it 
+3
+To return the first element without removing and shows null if it is empty
+3
+To check the size of the set 
+4
+To check the queue is empty or not
+false
+To check the element is present or not
+false
+To remove all the elements in the queue
+[]
+
+
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Queue<Integer> q = new LinkedList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("Elements in the array");
+        for(int i=0;i<n;i++)
+        q.add(sc.nextInt());
+        System.out.println(q);
+        System.out.println("To insert the element into the queue and returns true if it is successful");
+        System.out.println(q.offer(sc.nextInt()));
+        System.out.println(q);
+        System.out.println("To remove and return the first element from the queue");
+        System.out.println(q.remove());
+        System.out.println(q);
+        System.out.println("To remove and return the first element");
+        System.out.println(q.poll());
+        System.out.println("To return the first element without removing it ");
+        System.out.println(q.element());
+        System.out.println("To return the first element without removing and shows null if it is empty");
+        System.out.println(q.peek());
+        System.out.println("To check the size of the set ");
+        System.out.println(q.size());
+        System.out.println("To check the queue is empty or not");
+        System.out.println(q.isEmpty());
+        System.out.println("To check the element is present or not");
+        System.out.println(q.contains(10));
+        System.out.println("To remove all the elements in the queue");
+        q.clear();
+        System.out.println(q);
+        
+    }
+}
+
+// PRIORITY QUEUE
+
