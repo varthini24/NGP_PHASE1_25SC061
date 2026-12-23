@@ -853,4 +853,245 @@ class Main
     }
 }
 
+14.VECTOR LIST
 
+Vector 
+
+add(element)       - Adds an element to the Vector.
+add(index, element) - Adds an element at a specified index.
+get(index) - Returns the element at the specified index.
+set(index, element) - Replaces an element at the specified index.
+remove(index) - Removes the element at the specified index.
+remove(element) - Removes the specified element.
+size() - Returns the number of elements in the Vector.
+capacity() - Returns the current storage capacity of the Vector.
+contains(element) - Checks whether the element exists in the Vector.
+isEmpty() - Checks whether the Vector is empty.
+clear() - Removes all elements from the Vector.
+firstElement() - Returns the first element of the Vector.
+lastElement() - Returns the last element of the Vector.
+indexOf(element) - Returns the first occurrence index of an element.
+lastIndexOf(element) - Returns the last occurrence index of an element.
+elementAt(index) - Returns the element at the specified index.
+addElement(element) - Adds an element to the end of the Vector.
+removeElement(element)- Removes the first occurrence of the specified element.
+removeAllElements() - Removes all elements from the Vector.
+insertElementAt(element, index) - Inserts an element at the specified index.
+setSize(size) - Changes the number of elements in the Vector.
+toArray() - Converts the Vector into an array.
+
+
+//
+Initial Vector: [Apple, Banana, Mango, Banana]
+After insertions: [Apple, Orange, Banana, Grapes, Mango, Banana]
+Element at index 2 (get): Banana
+Element at index 3 (elementAt): Grapes
+First element: Apple
+Last element: Banana
+After replacing index 0: [Pineapple, Orange, Banana, Grapes, Mango, Banana]
+Contains 'Mango'? true
+First index of 'Banana': 2
+Last index of 'Banana': 5
+Current Size: 6
+Current Capacity: 10
+After removals: [Pineapple, Orange, Mango]
+After setSize(5): [Pineapple, Orange, Mango, null, null]
+Converted to Array: [Pineapple, Orange, Mango, null, null]
+After clear(), isEmpty(): true
+After removeAllElements(), size: 0
+
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        // Initialize a Vector of Strings
+        Vector<String> fruits = new Vector<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.addElement("Mango");
+        fruits.add("Banana"); // Duplicate added to test index methods
+        System.out.println("Initial Vector: " + fruits);
+        fruits.add(1, "Orange");
+        fruits.insertElementAt("Grapes", 3);
+        System.out.println("After insertions: " + fruits);
+        System.out.println("Element at index 2 (get): " + fruits.get(2));
+        System.out.println("Element at index 3 (elementAt): " + fruits.elementAt(3));
+        System.out.println("First element: " + fruits.firstElement());
+        System.out.println("Last element: " + fruits.lastElement());
+        fruits.set(0, "Pineapple");
+        System.out.println("After replacing index 0: " + fruits);
+        System.out.println("Contains 'Mango'? " + fruits.contains("Mango"));
+        System.out.println("First index of 'Banana': " + fruits.indexOf("Banana"));
+        System.out.println("Last index of 'Banana': " + fruits.lastIndexOf("Banana"));
+        System.out.println("Current Size: " + fruits.size());
+        System.out.println("Current Capacity: " + fruits.capacity());
+        fruits.remove(2); // Removes element at index 2
+        fruits.remove("Grapes"); // Removes "Grapes"
+        fruits.removeElement("Banana"); // Removes first occurrence of "Banana"
+        System.out.println("After removals: " + fruits);
+        fruits.setSize(5); // Expands size to 5, padding extra slots with null
+        System.out.println("After setSize(5): " + fruits);
+        Object[] fruitArray = fruits.toArray();
+        System.out.println("Converted to Array: " + Arrays.toString(fruitArray));
+        fruits.clear();
+        System.out.println("After clear(), isEmpty(): " + fruits.isEmpty());
+        fruits.add("Kiwi");
+        fruits.removeAllElements();
+        System.out.println("After removeAllElements(), size: " + fruits.size());
+    }
+}
+
+
+15.ARRAY DEQUEUE
+
+Method	Purpose
+addFirst()  Adds at beginning
+addLast()	Adds at end
+offerFirst()	Inserts at beginning
+offerLast()	Inserts at end
+removeFirst()	Removes first element
+removeLast()	Removes last element
+pollFirst()	Removes first or returns null
+pollLast()	Removes last or returns null
+getFirst()	Returns first element
+getLast()	Returns last element
+peekFirst()	Returns first or null
+peekLast()	Returns last or null
+removeFirstOccurrence()	Removes first matching occurrence
+removeLastOccurrence()	Removes last matching occurrence
+size()	Returns size
+isEmpty()	Checks whether empty
+contains()	Checks element
+clear()	Removes all elements
+
+//
+5
+Elements in the deque
+10
+20
+30
+50
+60
+[10, 20, 30, 50, 60]
+To insert an element at the end
+70
+true
+[10, 20, 30, 50, 60, 70]
+To insert an element at the beginning
+5
+[5, 10, 20, 30, 50, 60, 70]
+To insert an element at the end
+80
+[5, 10, 20, 30, 50, 60, 70, 80]
+To remove the first element
+5
+[10, 20, 30, 50, 60, 70, 80]
+To remove the last element
+80
+[10, 20, 30, 50, 60, 70]
+To remove and return the first element
+10
+[20, 30, 50, 60, 70]
+To remove and return the last element
+70
+[20, 30, 50, 60]
+To return the first element without removing it
+20
+To return the last element without removing it
+60
+To return the first element or null if empty
+20
+To return the last element or null if empty
+60
+To check the size of the deque
+4
+To check whether the deque is empty or not
+false
+To check whether an element is present or not
+false
+To remove the first occurrence of an element
+false
+To remove the last occurrence of an element
+false
+To remove all the elements in the deque
+[]
+
+
+import java.util.*;
+
+class Main
+{
+    public static void main(String[] args) {
+
+        Deque<Integer> q = new LinkedList<Integer>();
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        System.out.println("Elements in the deque");
+        for(int i = 0; i < n; i++)
+            q.add(sc.nextInt());
+
+        System.out.println(q);
+
+        System.out.println("To insert an element at the end");
+        System.out.println(q.offer(sc.nextInt()));
+        System.out.println(q);
+
+        System.out.println("To insert an element at the beginning");
+        q.offerFirst(sc.nextInt());
+        System.out.println(q);
+
+        System.out.println("To insert an element at the end");
+        q.offerLast(sc.nextInt());
+        System.out.println(q);
+
+        System.out.println("To remove the first element");
+        System.out.println(q.removeFirst());
+        System.out.println(q);
+
+        System.out.println("To remove the last element");
+        System.out.println(q.removeLast());
+        System.out.println(q);
+
+        System.out.println("To remove and return the first element");
+        System.out.println(q.pollFirst());
+        System.out.println(q);
+
+        System.out.println("To remove and return the last element");
+        System.out.println(q.pollLast());
+        System.out.println(q);
+
+        System.out.println("To return the first element without removing it");
+        System.out.println(q.getFirst());
+
+        System.out.println("To return the last element without removing it");
+        System.out.println(q.getLast());
+
+        System.out.println("To return the first element or null if empty");
+        System.out.println(q.peekFirst());
+
+        System.out.println("To return the last element or null if empty");
+        System.out.println(q.peekLast());
+
+        System.out.println("To check the size of the deque");
+        System.out.println(q.size());
+
+        System.out.println("To check whether the deque is empty or not");
+        System.out.println(q.isEmpty());
+
+        System.out.println("To check whether an element is present or not");
+        System.out.println(q.contains(10));
+
+        System.out.println("To remove the first occurrence of an element");
+        System.out.println(q.removeFirstOccurrence(10));
+
+        System.out.println("To remove the last occurrence of an element");
+        System.out.println(q.removeLastOccurrence(10));
+
+        System.out.println("To remove all the elements in the deque");
+        q.clear();
+        System.out.println(q);
+    }
+}
