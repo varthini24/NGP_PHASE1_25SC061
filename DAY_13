@@ -880,7 +880,6 @@ insertElementAt(element, index) - Inserts an element at the specified index.
 setSize(size) - Changes the number of elements in the Vector.
 toArray() - Converts the Vector into an array.
 
-
 //
 Initial Vector: [Apple, Banana, Mango, Banana]
 After insertions: [Apple, Orange, Banana, Grapes, Mango, Banana]
