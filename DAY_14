@@ -1,0 +1,104 @@
+// HEAD RECURSION
+
+// 1 2 3
+import java.util.*;
+class Main
+{
+    static void display(int n)
+    {
+        if(n>0){
+        display(n-1);
+        System.out.print(n +" ");
+        }
+    }
+    public static void main (String[] args) {
+        int n = 3;
+        display(n);
+    }
+}
+
+2.TAIL RECURSION
+
+// 3 2 1 
+
+import java.util.*;
+class Main
+{
+    static void display(int n)
+    {
+        if(n>0){
+        System.out.print(n +" ");
+        display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        int n = 3;
+        display(n);
+    }
+}
+
+3.FACRORIAL USING RECURSION
+// 5
+// 120
+
+import java.util.*;
+class Main
+{
+    static int display(int n)
+    {
+        if(n==0|| n==1)
+        return 1;
+        int res= n*display(n-1);
+        return (res);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = display(n);
+        System.out.println(ans);
+    }
+}
+
+4.SUM OF SERIES
+// 5
+// 15
+
+import java.util.*;
+class Main
+{
+    static int display(int n)
+    {
+        if(n==0)
+        return 0;
+        int res = display(n-1);
+        return(n+res);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans=display(n);
+        System.out.println(ans);
+    }
+}
+
+5.FIBONACCI SERIES
+// 7
+// 13
+
+ import java.util.*;
+class Main 
+{
+    static int fib(int n)
+    {
+        if(n==0 || n==1)
+        return n;
+        int res= fib(n-1)+fib(n-2);
+        return res;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = fib(n);
+        System.out.println(ans);
+    }
+}
