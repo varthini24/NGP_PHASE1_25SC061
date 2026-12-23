@@ -119,3 +119,25 @@ class Main
         fun(3);
     }
 }
+
+
+7.TO FIND THE PRODUCT OF THE GIVEN DIGIT
+// 123
+// 6
+
+import java.util.*;
+class Main 
+{
+    static int display(int n){
+    if(n==0)
+    return 1;
+    int ans = display(n/10);
+    return (ans*(n%10));
+    }
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    int res = display(n);
+    System.out.println(res);
+}
+}
