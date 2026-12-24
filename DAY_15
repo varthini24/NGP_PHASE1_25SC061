@@ -119,3 +119,29 @@ class Main
         System.out.print(mcz(arr,0,0,0)+" ");
     }
 }
+
+5.TO REVERSE THE ELEMENTS IN THE STRING 
+// VARTHINI
+// INIHTRAV
+
+import java.util.*;
+class Main 
+{
+    static void reverse(char[] arr,int s,int e)
+    {
+        if(s>=e)
+        return;
+        char temp=arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        reverse(arr,s+1,e-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String name = sc.nextLine();
+        char arr[]=name.toCharArray();
+        int e = arr.length-1;
+        reverse(arr,0,e);
+        System.out.println(new String (arr));
+    }
+}
