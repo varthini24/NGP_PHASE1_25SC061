@@ -1,0 +1,56 @@
+1.TO PRINT THE SUM OF THE ELEMENTS IN THE ARRAY USING RECURSION
+// 5
+// 10 20 30 40 50 
+
+// 150
+
+import java.util.*;
+class Main 
+{
+    static int sum(int arr[],int n)
+    {
+        if(n==0)
+        return 0;
+        else{
+        int f=arr[n-1]+sum(arr,(n-1));
+        return f;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        System.out.println(sum(arr,n));
+    }
+}
+
+2.TO PRINT THE MAXIMUM VALUE FROM THE ARRAY 
+// 5
+// 10 20 30 40 50
+
+//50
+
+import java.util.*;
+class Main 
+{
+    static int sum(int arr[],int n)
+    {
+        if(n==1)
+        return arr[0];
+        int res=sum(arr,n-1);
+        if(arr[n-1]>res)
+        return arr[n-1];
+        return res;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        System.out.println(sum(arr,n));
+    }
+}
+
