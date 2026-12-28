@@ -466,3 +466,277 @@ class Main
         m.display();
     }
 }
+
+7.TO PRINT THE REVERSE OF THE ELEMENETS IN THE DOUBLY LINKED LIST
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next,prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head ==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+        
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return;
+        }
+        else{
+            Node tail=head;    // HERE WE ARE TRAVERSING FROM THE HEAD TO THE TAIL OR WE CAN DO 
+            while(tail.next!=null)             // Node temp=tail;
+                                               // while(temp!=null)
+            {                                  // System.out.print(temp.data);
+                tail=tail.next;                // temp=temp.prev;
+            }                                  // HERE THE TAIL WILL POINT OUT THE LAST VALUE ONLY SO WE CAN PRINT THE VALUES FROM THE BACK BY TRAVERSING
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+8.TO REVERSE THE ELEMENETS IN THE LINKED LIST BY GETTING THE NUMBER OF INPUTS FROM THE USER
+
+// 5
+201 202 203 204 205
+
+
+// 205 204 203 202 201 
+
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next,prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head ==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+        
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return;
+        }
+        else{
+            Node temp =tail;
+            while(temp!=null)
+            {
+                System.out.print(temp.data + " ");
+                temp=temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
+
+
+9.TO FIND THE OCCURRENCE OF THE ELEMENT IN THE DOUBLY LINKED LIST
+
+// 5
+10 10 20 30 40
+10
+
+// Specific occurrance element count 2
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next,prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head ==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+        
+    }
+    void display(int s)
+    {
+        int c=0;
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail!=null)
+            {
+                if(tail.data==s)
+                c++;
+                tail=tail.next;
+            }
+        }
+        System.out.print("Specific occurrance element count "+c);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+        int s = sc.nextInt();
+        m.display(s);
+    }
+}
+
+10.CIRCULAR LINKED LIST
+
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next,prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head ==null)
+        {
+            head=n;
+            tail=n;
+            tail.next=head;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+        
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return;
+        }
+        else{
+            Node tail=head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+    
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
