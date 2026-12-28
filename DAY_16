@@ -678,7 +678,10 @@ class Main
 
 10.CIRCULAR LINKED LIST
 
+// 5
+10 20 30 40 50
 
+// 10 20 30 40 50 
 import java.util.*;
 class Node 
 {
