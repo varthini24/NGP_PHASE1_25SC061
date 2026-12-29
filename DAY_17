@@ -1,0 +1,342 @@
+1.CIRCULAR DOUBLY LINKED LIST
+
+// 3
+1 2 3
+// 1 2 3 
+
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if (head==null)
+        {
+            head=n;
+            tail=n;
+            head.prev=n;
+            head.next=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            n.next=head;
+            head.prev=n;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked list is empty");
+        }
+        else{
+            Node tail = head;
+            do
+            {
+                System.out.print(tail.data + " ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
+
+2.SINGLY LINKED LIST [ INSERTION AT FRONT ]
+
+// 3
+1 2 3
+position: 1
+data: 5
+
+//5 1 2 3 
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if (head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void InsertAtFront(int p,int d1)
+    {
+        Node n = new Node(d1);
+        if(p==1)
+        {
+            n.next=head;
+            head=n;
+            tail=n;
+            return;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked list is empty");
+        }
+        else{
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data + " ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        System.out.print("position: ");
+        int p = sc.nextInt();
+        System.out.print("data: ");
+        int d1=sc.nextInt();
+        m.InsertAtFront(p,d1);
+        m.display();
+    }
+}
+
+3.SINGLY LINKED LIST [ INSERTION AT MIDDLE ]
+
+// 5
+1 2 3 4 5
+position: 3
+data: 8
+
+// 1 2 8 3 4 5 
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if (head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void InsertAtMiddle(int p,int d1)
+    {
+        Node n = new Node(d1);
+        if(p==1)
+        {
+            n.next=head;
+            head=n;
+            tail=n;
+            return;
+        }
+            Node tail=head;
+            for(int i=1;i<p-1;i++)
+            {
+                tail=tail.next;
+            }
+            if(tail==null)
+            {
+                System.out.print("Invalid Position");
+                return;
+            }
+            n.next=tail.next;
+            tail.next=n;
+            if(n.next==null)
+            tail=n;
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked list is empty");
+        }
+        else{
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data + " ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        System.out.print("position: ");
+        int p = sc.nextInt();
+        System.out.print("data: ");
+        int d1=sc.nextInt();
+        m.InsertAtMiddle(p,d1);
+        m.display();
+    }
+}
+
+4.SINGLY LINKED LIST [ INSERT AT THE END ]
+
+// 5
+1 2 3 4 5
+data: 8
+
+// 1 2 3 4 5 8 
+
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if (head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void InsertAtMiddle(int p,int d1)
+    {
+        Node n = new Node(d1);
+        if(p==1)
+        {
+            n.next=head;
+            head=n;
+            tail=n;
+            return;
+        }
+            Node tail=head;
+            for(int i=1;i<p-1;i++)
+            {
+                tail=tail.next;
+            }
+            if(tail==null)
+            {
+                System.out.print("Invalid Position");
+                return;
+            }
+            n.next=tail.next;
+            tail.next=n;
+            if(n.next==null)
+            tail=n;
+    }
+    void InsertAtEnd(int d1)
+    {
+        Node n = new Node(d1);
+        tail.next=n;
+        tail=n;
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked list is empty");
+        }
+        else{
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data + " ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        // System.out.print("position: ");
+        // int p = sc.nextInt();
+        System.out.print("data: ");
+        int d1=sc.nextInt();
+        m.InsertAtEnd(d1);
+        m.display();
+    }
+}
