@@ -417,3 +417,132 @@ class Main
         System.out.println("Invalid");
     }
 }
+
+4.QUEUE
+
+// 3
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+10
+10 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+20
+20 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+30
+30 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+40
+Queue is Full
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+2
+10 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+3
+20 30 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+4
+
+
+import java.util.*;
+class Queue
+{
+    int rear,front;
+    int arr[];
+    int n;
+    Queue(int size)
+    {
+        this.n=size;
+        arr=new int[n];
+        this.rear=-1;
+        this.front=0;
+    }
+    void enqueue(int d)
+    {
+        if(rear==n-1)
+        {
+            System.out.println("Queue is Full");
+            return;
+        }
+        arr[++rear]=d;
+        System.out.println(arr[rear]+" ");
+        
+    }
+    void dequeue()
+    {
+        if(front>rear)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        System.out.println(arr[front++]+" ");
+    }
+    void display()
+    {
+        if(front>rear)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        for(int i=front;i<=rear;i++)
+        System.out.print(arr[i]+" ");
+        System.out.println();
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Queue q = new Queue(n);
+        while(true)
+        {
+            System.out.println("1.Enqueue");
+            System.out.println("2.Dequeue");
+            System.out.println("3.Display");
+            System.out.println("4.Exit");
+            int c = sc.nextInt();
+            switch(c)
+            {
+                case 1:
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                System.out.println("Invalid input");
+            }
+        }
+    }
+}
