@@ -1,0 +1,188 @@
+1.STACK [ IMPLEMENTATION USING ARRAY ]
+
+// Enter the size: 
+5
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+1
+Enter the element: 
+10
+10 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+1
+Enter the element: 
+20
+20 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+1
+Enter the element: 
+30
+30 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+4 1
+Enter the element: 
+40
+40 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+1
+Enter the element: 
+50
+50 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+4
+50 40 30 20 10 1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+2
+50 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+4
+40 30 20 10 1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+3
+40 
+1.push
+2.pop
+3.peek
+4.display
+5.exit
+Enter you choice: 
+5
+
+
+import java.util.*;
+class Stack 
+{
+    int top;
+    int n;
+    int arr[];
+    Stack(int size)
+    {
+        this.n=size;
+        this.top=-1;
+        arr=new int[size];
+    }
+    void push(int d)
+    {
+        if(top==n-1)
+        {
+        System.out.println("Stack Overflow");
+        return;
+        }
+        arr[++top]=d;
+        System.out.println(arr[top]+" ");
+        
+    }
+    void pop()
+    {
+        if(top==-1)
+        {
+        System.out.println("Stack is UnderFlow");
+        return;
+        }
+        System.out.println(arr[top]+" ");
+        top--;
+    }
+    void peek()
+    {
+        if(top==-1)
+        {
+        System.out.println("Stack is UnderFlow");
+        return;
+        }
+        System.out.println(arr[top]+" ");
+    }
+    void display()
+    {
+        if(top==-1)
+        {
+            System.out.println("Stack is Underflow");
+            return;
+        }
+        for(int i=top;i>=0;i--)
+        {
+            System.out.print(arr[i]+" ");
+        }
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the size: ");
+        int size = sc.nextInt();
+        Stack s = new Stack(size);
+        while(true)
+        {
+            System.out.println("1.push");
+            System.out.println("2.pop");
+            System.out.println("3.peek");
+            System.out.println("4.display");
+            System.out.println("5.exit");
+            System.out.println("Enter you choice: ");
+            int n = sc.nextInt();
+            switch(n)
+            {
+                case 1:
+                    System.out.println("Enter the element: ");
+                    int d=sc.nextInt();
+                    s.push(d);
+                    break;
+                case 2:
+                    s.pop();
+                    break;
+                case 3:
+                    s.peek();
+                    break;
+                case 4:
+                    s.display();
+                    break;
+                case 5:
+                    return;
+                default:
+                    System.out.println("Invalid choice");
+            }
+        }
+    }
+}
