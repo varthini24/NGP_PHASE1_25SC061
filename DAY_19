@@ -259,3 +259,91 @@ class Main
         System.out.print(st.pop());
     }
 }
+
+4.
+
+import java.util.*;
+class Queue
+{
+    Stack<Integer> s1=new Stack();
+    Stack<Integer> s2=new Stack();
+    void push(int d)
+    {
+        s1.push(d);
+    }
+    int pop()
+    {
+      if(s2.isEmpty())
+      {
+          while(!s1.isEmpty())
+          {
+              s2.push(s1.pop());
+          }
+      }
+      return s2.pop();
+    }
+    int peek()
+    {
+    if(s2.isEmpty())
+    {
+        while(!s1.isEmpty())
+        {
+            s2.push(s1.pop());
+        }
+    }
+    return s2.peek();
+    }
+    boolean empty()
+    {
+return s1.isEmpty() && s2.isEmpty();
+    }
+}
+
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue q =new Queue();
+        while(true)
+        {
+            System.out.println("1.Push");
+             System.out.println("2.Pop");
+              System.out.println("3.Peek");
+              System.out.println("4.Empty");
+              System.out.println("5.Exit");
+              System.out.println("Enter the choice");
+              int ch=obj.nextInt();
+              switch(ch)
+              {
+                  case 1:
+                      System.out.println("Enter Element ");
+                      int d=obj.nextInt();
+                      q.push(d);
+                System.out.println(d+" inserted");
+                break;
+                      case 2:
+                          if(!q.empty())
+                System.out.println("Deleted "+ q.pop());
+                          else 
+                          System.out.println("Queue is Empty");
+                        break;
+                       case 3:
+                          if(!q.empty())
+                System.out.println("Front Element "+ q.peek());
+                else 
+                          System.out.println("Queue is Empty");
+                        break;
+                        case 4:
+                          System.out.println(q.empty());  
+                            break;
+                        case 5:
+                            return;
+                        default:
+                        System.out.println("Invalid choice");
+              }
+              
+              
+            
+        }
+    }
+}s
